@@ -3665,6 +3665,20 @@ export const shows: ShowSummary[] = [
     "durationSeconds": 9957
   },
   {
+    "id": "19790701",
+    "date": "1979-07-01",
+    "venue": "Seattle Center Coliseum",
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19790701.svg",
+    "songCount": 21,
+    "durationSeconds": 10403
+  },
+  {
     "id": "19790812",
     "date": "1979-08-12",
     "venue": "Red Rocks Amphitheatre",
@@ -4811,6 +4825,20 @@ export const shows: ShowSummary[] = [
     "durationSeconds": 8336
   },
   {
+    "id": "19860413",
+    "date": "1986-04-13",
+    "venue": "Irvine Meadows Amphitheatre",
+    "city": "Irvine",
+    "state": "CA",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19860413.svg",
+    "songCount": 19,
+    "durationSeconds": 8477
+  },
+  {
     "id": "19860503",
     "date": "1986-05-03",
     "venue": "Cal Expo Amphitheatre",
@@ -5047,6 +5075,20 @@ export const shows: ShowSummary[] = [
     "svg": "/shows/19880405.svg",
     "songCount": 20,
     "durationSeconds": 8549
+  },
+  {
+    "id": "19880407",
+    "date": "1988-04-07",
+    "venue": "Worcester Centrum",
+    "city": "Worcester",
+    "state": "MA",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19880407.svg",
+    "songCount": 20,
+    "durationSeconds": 8188
   },
   {
     "id": "19880408",
@@ -6653,6 +6695,34 @@ export const shows: ShowSummary[] = [
     "durationSeconds": 9717
   },
   {
+    "id": "19920317",
+    "date": "1992-03-17",
+    "venue": "Spectrum",
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19920317.svg",
+    "songCount": 16,
+    "durationSeconds": 7867
+  },
+  {
+    "id": "19920318",
+    "date": "1992-03-18",
+    "venue": "Spectrum",
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19920318.svg",
+    "songCount": 18,
+    "durationSeconds": 9849
+  },
+  {
     "id": "19920320",
     "date": "1992-03-20",
     "venue": "Copps Coliseum",
@@ -6666,6 +6736,48 @@ export const shows: ShowSummary[] = [
     "svg": "/shows/19920320.svg",
     "songCount": 17,
     "durationSeconds": 8997
+  },
+  {
+    "id": "19920321",
+    "date": "1992-03-21",
+    "venue": "Copps Coliseum",
+    "city": "Hamilton",
+    "state": "ON",
+    "country": "CAN",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19920321.svg",
+    "songCount": 16,
+    "durationSeconds": 8319
+  },
+  {
+    "id": "19920323",
+    "date": "1992-03-23",
+    "venue": "The Palace of Auburn Hills",
+    "city": "Auburn Hills",
+    "state": "MI",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19920323.svg",
+    "songCount": 19,
+    "durationSeconds": 9503
+  },
+  {
+    "id": "19920324",
+    "date": "1992-03-24",
+    "venue": "The Palace of Auburn Hills",
+    "city": "Auburn Hills",
+    "state": "MI",
+    "country": "USA",
+    "tags": [
+      "Dead Drops"
+    ],
+    "svg": "/shows/19920324.svg",
+    "songCount": 19,
+    "durationSeconds": 8907
   },
   {
     "id": "19920606",
