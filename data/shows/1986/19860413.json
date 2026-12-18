@@ -1,0 +1,88 @@
+{
+  "id": "19860413",
+  "date": "1986-04-13",
+  "venue": "Irvine Meadows Amphitheatre",
+  "city": "Irvine",
+  "state": "CA",
+  "country": "USA",
+  "tags": ["Dead Drops"],
+  "source": "dead-drop:19860413",
+  "songs": [
+    {
+      "title": "Iko Iko",
+      "duration": "6:42"
+    },
+    {
+      "title": "New Minglewood Blues",
+      "duration": "7:40"
+    },
+    {
+      "title": "Peggy-O",
+      "duration": "6:07"
+    },
+    {
+      "title": "Desolation Row",
+      "duration": "11:01"
+    },
+    {
+      "title": "Mississippi Half-Step Uptown Toodeloo",
+      "duration": "6:52"
+    },
+    {
+      "title": "Supplication",
+      "duration": "4:47"
+    },
+    {
+      "title": "Let It Grow",
+      "duration": "12:32"
+    },
+    {
+      "title": "China Cat Sunflower",
+      "duration": "6:17"
+    },
+    {
+      "title": "I Know You Rider",
+      "duration": "5:40"
+    },
+    {
+      "title": "Looks Like Rain",
+      "duration": "9:19"
+    },
+    {
+      "title": "Terrapin Station",
+      "duration": "5:38"
+    },
+    {
+      "title": "Don't Need Love",
+      "duration": "6:03"
+    },
+    {
+      "title": "Drums",
+      "duration": "12:06"
+    },
+    {
+      "title": "Space",
+      "duration": "7:07"
+    },
+    {
+      "title": "I Need a Miracle",
+      "duration": "4:14"
+    },
+    {
+      "title": "Black Peter",
+      "duration": "6:59"
+    },
+    {
+      "title": "Throwing Stones",
+      "duration": "8:28"
+    },
+    {
+      "title": "Turn On Your Love Light",
+      "duration": "8:37"
+    },
+    {
+      "title": "Box of Rain",
+      "duration": "5:08"
+    }
+  ]
+}

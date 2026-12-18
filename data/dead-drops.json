@@ -43,6 +43,13 @@
       "note": "read from the PlayDead app; retimes a sourceless 2013 legacy show. Setlist order matched the legacy art exactly. The app merges the Playing (13:37) and Let It Grow (10:37) sandwiches the corpus splits three ways; Jason timed the seams by ear and both groups sum to their app totals exactly"
     },
     {
+      "date": "1979-07-01",
+      "venue": "Seattle Center Coliseum, Seattle, WA",
+      "transfer": "Cassette, 24 bit/192 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the corpus's first show at the Coliseum, a different building from the Seattle Center Arena of 1973-06-26. JerryBase bills both nights as Seattle Center Arena, probably because the Coliseum was itself renamed Seattle Center Arena by 2018. The app and DeadBase use Arena for 1973 and Coliseum for 1979, which is the name each room had at the time, so that is what's used (Jason, 2026-12-17)"
+    },
+    {
       "date": "1979-08-14",
       "venue": "McNichols Sports Arena, Denver, CO",
       "transfer": "Reel, 24 bit/192 kHz, N.R. No",
@@ -211,6 +218,13 @@
       "note": "read from the PlayDead app, which shortens the room to \"Irvine Meadows\"; JerryBase gives Irvine Meadows Amphitheatre and that is what the corpus uses (Jason, 2026-08-19)"
     },
     {
+      "date": "1986-04-13",
+      "venue": "Irvine Meadows, Irvine, CA",
+      "transfer": "Cassette, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the app says \"Irvine Meadows\", the corpus \"Irvine Meadows Amphitheatre\" (19860412, from JerryBase). The app titles Set Two's fourth track Lady With a Fan; DeadBase and JerryBase list it as Terrapin Station, noting only the Lady With a Fan section was played, so it is authored as Terrapin Station (Jason, 2026-12-17) — the reverse of 1977-05-22, where only the Lady With a Fan section was skipped"
+    },
+    {
       "date": "1987-09-15",
       "venue": "Madison Square Garden, New York, NY",
       "transfer": "Cassette, 24 bit/192 kHz, N.R. No",
@@ -265,6 +279,13 @@
       "transfer": "DAT, 24 bit/96 kHz, N.R. No",
       "capturedOn": "2026-08-20",
       "note": "read from the PlayDead app; the app spells the Set Two track \"Louie Louie\", the canon \"Louie, Louie\" — same song, corpus spelling used"
+    },
+    {
+      "date": "1988-04-07",
+      "venue": "The Centrum, Worcester, MA",
+      "transfer": "DAT, 24 bit/192 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the app says \"The Centrum\", the corpus \"Worcester Centrum\" (19880408, 19880409). Sugar Magnolia opens Set Two and Sunshine Daydream closes it, indexed as two tracks"
     },
     {
       "date": "1988-04-08",
@@ -531,6 +552,41 @@
       "transfer": "DAT, 24 bit/96 kHz, N.R. No",
       "capturedOn": "2026-11-17",
       "note": "read from the PlayDead app; the app prints \"The Spectrum\", the corpus spells it \"Spectrum\" (13 shows) and that is what the show uses"
+    },
+    {
+      "date": "1992-03-17",
+      "venue": "The Spectrum, Philadelphia, PA",
+      "transfer": "DAT, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the app says \"The Spectrum\", the corpus \"Spectrum\""
+    },
+    {
+      "date": "1992-03-18",
+      "venue": "The Spectrum, Philadelphia, PA",
+      "transfer": "DAT, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the app says \"The Spectrum\", the corpus \"Spectrum\""
+    },
+    {
+      "date": "1992-03-21",
+      "venue": "Copps Coliseum, Hamilton, ON",
+      "transfer": "DAT, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the venue matches the corpus spelling from the three existing Copps shows"
+    },
+    {
+      "date": "1992-03-23",
+      "venue": "The Palace, Auburn Hills, MI",
+      "transfer": "DAT, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the corpus's first show at this room. The app says \"The Palace\"; the full billed name is used (Jason, 2026-12-17)"
+    },
+    {
+      "date": "1992-03-24",
+      "venue": "The Palace, Auburn Hills, MI",
+      "transfer": "DAT, 24 bit/96 kHz, N.R. No",
+      "capturedOn": "2026-12-17",
+      "note": "read from the PlayDead app; the app says \"The Palace\", the corpus \"The Palace of Auburn Hills\" (19920323, Jason, 2026-12-17). The app's Me & My Uncle is the canonical Me and My Uncle"
     },
     {
       "date": "1993-03-29",

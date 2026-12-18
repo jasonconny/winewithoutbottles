@@ -1,0 +1,92 @@
+{
+  "id": "19880407",
+  "date": "1988-04-07",
+  "venue": "Worcester Centrum",
+  "city": "Worcester",
+  "state": "MA",
+  "country": "USA",
+  "tags": ["Dead Drops"],
+  "source": "dead-drop:19880407",
+  "songs": [
+    {
+      "title": "Touch of Grey",
+      "duration": "6:45"
+    },
+    {
+      "title": "Feel Like a Stranger",
+      "duration": "8:12"
+    },
+    {
+      "title": "Franklin's Tower",
+      "duration": "7:10"
+    },
+    {
+      "title": "New Minglewood Blues",
+      "duration": "7:20"
+    },
+    {
+      "title": "Row Jimmy",
+      "duration": "8:59"
+    },
+    {
+      "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+      "duration": "9:14"
+    },
+    {
+      "title": "Big Railroad Blues",
+      "duration": "4:13"
+    },
+    {
+      "title": "Around And Around",
+      "duration": "5:38"
+    },
+    {
+      "title": "Sugar Magnolia",
+      "duration": "5:48"
+    },
+    {
+      "title": "Scarlet Begonias",
+      "duration": "8:44"
+    },
+    {
+      "title": "Estimated Prophet",
+      "duration": "10:39"
+    },
+    {
+      "title": "Eyes Of The World",
+      "duration": "8:58"
+    },
+    {
+      "title": "Drums",
+      "duration": "7:13"
+    },
+    {
+      "title": "Space",
+      "duration": "5:27"
+    },
+    {
+      "title": "The Wheel",
+      "duration": "4:21"
+    },
+    {
+      "title": "Gimme Some Lovin'",
+      "duration": "4:39"
+    },
+    {
+      "title": "All Along the Watchtower",
+      "duration": "4:42"
+    },
+    {
+      "title": "Black Peter",
+      "duration": "8:09"
+    },
+    {
+      "title": "Sunshine Daydream",
+      "duration": "4:56"
+    },
+    {
+      "title": "Box of Rain",
+      "duration": "5:21"
+    }
+  ]
+}

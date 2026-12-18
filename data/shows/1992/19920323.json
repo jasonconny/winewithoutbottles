@@ -1,0 +1,88 @@
+{
+  "id": "19920323",
+  "date": "1992-03-23",
+  "venue": "The Palace of Auburn Hills",
+  "city": "Auburn Hills",
+  "state": "MI",
+  "country": "USA",
+  "tags": ["Dead Drops"],
+  "source": "dead-drop:19920323",
+  "songs": [
+    {
+      "title": "Jack Straw",
+      "duration": "6:17"
+    },
+    {
+      "title": "Cold Rain and Snow",
+      "duration": "7:01"
+    },
+    {
+      "title": "Walkin' Blues",
+      "duration": "6:58"
+    },
+    {
+      "title": "Loose Lucy",
+      "duration": "8:12"
+    },
+    {
+      "title": "When I Paint My Masterpiece",
+      "duration": "5:40"
+    },
+    {
+      "title": "West L.A. Fadeaway",
+      "duration": "7:35"
+    },
+    {
+      "title": "Beat It On Down The Line",
+      "duration": "3:16"
+    },
+    {
+      "title": "Tennessee Jed",
+      "duration": "7:55"
+    },
+    {
+      "title": "The Music Never Stopped",
+      "duration": "8:44"
+    },
+    {
+      "title": "Victim or the Crime",
+      "duration": "8:28"
+    },
+    {
+      "title": "Wave to the Wind",
+      "duration": "8:45"
+    },
+    {
+      "title": "Crazy Fingers",
+      "duration": "9:15"
+    },
+    {
+      "title": "Uncle John's Band",
+      "duration": "9:45"
+    },
+    {
+      "title": "Drums",
+      "duration": "14:18"
+    },
+    {
+      "title": "Space",
+      "duration": "12:49"
+    },
+    {
+      "title": "The Wheel",
+      "duration": "4:57"
+    },
+    {
+      "title": "All Along the Watchtower",
+      "duration": "6:53"
+    },
+    {
+      "title": "Morning Dew",
+      "duration": "13:47"
+    },
+    {
+      "title": "Gloria",
+      "duration": "7:48"
+    }
+  ]
+}

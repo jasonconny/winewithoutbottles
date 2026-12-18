@@ -1,0 +1,88 @@
+{
+  "id": "19920324",
+  "date": "1992-03-24",
+  "venue": "The Palace of Auburn Hills",
+  "city": "Auburn Hills",
+  "state": "MI",
+  "country": "USA",
+  "tags": ["Dead Drops"],
+  "source": "dead-drop:19920324",
+  "songs": [
+    {
+      "title": "Touch of Grey",
+      "duration": "7:02"
+    },
+    {
+      "title": "Greatest Story Ever Told",
+      "duration": "4:54"
+    },
+    {
+      "title": "New Speedway Boogie",
+      "duration": "6:54"
+    },
+    {
+      "title": "Me and My Uncle",
+      "duration": "3:19"
+    },
+    {
+      "title": "Big River",
+      "duration": "6:35"
+    },
+    {
+      "title": "Way to Go Home",
+      "duration": "6:42"
+    },
+    {
+      "title": "So Many Roads",
+      "duration": "6:46"
+    },
+    {
+      "title": "Corrina",
+      "duration": "9:36"
+    },
+    {
+      "title": "China Cat Sunflower",
+      "duration": "6:17"
+    },
+    {
+      "title": "I Know You Rider",
+      "duration": "6:50"
+    },
+    {
+      "title": "Saint of Circumstance",
+      "duration": "7:29"
+    },
+    {
+      "title": "Foolish Heart",
+      "duration": "9:10"
+    },
+    {
+      "title": "Drums",
+      "duration": "16:23"
+    },
+    {
+      "title": "Space",
+      "duration": "11:24"
+    },
+    {
+      "title": "I Need a Miracle",
+      "duration": "5:08"
+    },
+    {
+      "title": "Stella Blue",
+      "duration": "8:50"
+    },
+    {
+      "title": "Throwing Stones",
+      "duration": "9:46"
+    },
+    {
+      "title": "Not Fade Away",
+      "duration": "9:44"
+    },
+    {
+      "title": "The Weight",
+      "duration": "5:38"
+    }
+  ]
+}

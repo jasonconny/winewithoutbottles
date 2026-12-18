@@ -1,0 +1,100 @@
+{
+  "id": "19790701",
+  "date": "1979-07-01",
+  "venue": "Seattle Center Coliseum",
+  "city": "Seattle",
+  "state": "WA",
+  "country": "USA",
+  "tags": [
+    "Dead Drops"
+  ],
+  "svg": "/shows/19790701.svg",
+  "songCount": 21,
+  "durationSeconds": 10403,
+  "songs": [
+    {
+      "title": "Mississippi Half-Step Uptown Toodeloo",
+      "durationSeconds": 516
+    },
+    {
+      "title": "Franklin's Tower",
+      "durationSeconds": 723
+    },
+    {
+      "title": "Mama Tried",
+      "durationSeconds": 154
+    },
+    {
+      "title": "Mexicali Blues",
+      "durationSeconds": 387
+    },
+    {
+      "title": "Peggy-O",
+      "durationSeconds": 530
+    },
+    {
+      "title": "New Minglewood Blues",
+      "durationSeconds": 369
+    },
+    {
+      "title": "Stagger Lee",
+      "durationSeconds": 477
+    },
+    {
+      "title": "El Paso",
+      "durationSeconds": 306
+    },
+    {
+      "title": "Brown-Eyed Women",
+      "durationSeconds": 402
+    },
+    {
+      "title": "Passenger",
+      "durationSeconds": 346
+    },
+    {
+      "title": "Don't Ease Me In",
+      "durationSeconds": 287
+    },
+    {
+      "title": "Samson And Delilah",
+      "durationSeconds": 557
+    },
+    {
+      "title": "Sugaree",
+      "durationSeconds": 813
+    },
+    {
+      "title": "Terrapin Station",
+      "durationSeconds": 664
+    },
+    {
+      "title": "Playing in the Band",
+      "durationSeconds": 820
+    },
+    {
+      "title": "Drums",
+      "durationSeconds": 586
+    },
+    {
+      "title": "Space",
+      "durationSeconds": 233
+    },
+    {
+      "title": "Stella Blue",
+      "durationSeconds": 620
+    },
+    {
+      "title": "Truckin'",
+      "durationSeconds": 569
+    },
+    {
+      "title": "Around And Around",
+      "durationSeconds": 544
+    },
+    {
+      "title": "Shakedown Street",
+      "durationSeconds": 500
+    }
+  ]
+}

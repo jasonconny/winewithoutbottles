@@ -1,0 +1,80 @@
+{
+  "id": "19920321",
+  "date": "1992-03-21",
+  "venue": "Copps Coliseum",
+  "city": "Hamilton",
+  "state": "ON",
+  "country": "CAN",
+  "tags": [
+    "Dead Drops"
+  ],
+  "svg": "/shows/19920321.svg",
+  "songCount": 16,
+  "durationSeconds": 8319,
+  "songs": [
+    {
+      "title": "Help On The Way",
+      "durationSeconds": 261
+    },
+    {
+      "title": "Slipknot!",
+      "durationSeconds": 333
+    },
+    {
+      "title": "Franklin's Tower",
+      "durationSeconds": 700
+    },
+    {
+      "title": "Little Red Rooster",
+      "durationSeconds": 512
+    },
+    {
+      "title": "Peggy-O",
+      "durationSeconds": 394
+    },
+    {
+      "title": "Queen Jane Approximately",
+      "durationSeconds": 414
+    },
+    {
+      "title": "So Many Roads",
+      "durationSeconds": 410
+    },
+    {
+      "title": "Way to Go Home",
+      "durationSeconds": 415
+    },
+    {
+      "title": "Corrina",
+      "durationSeconds": 612
+    },
+    {
+      "title": "Terrapin Station",
+      "durationSeconds": 1135
+    },
+    {
+      "title": "Drums",
+      "durationSeconds": 760
+    },
+    {
+      "title": "Space",
+      "durationSeconds": 751
+    },
+    {
+      "title": "The Last Time",
+      "durationSeconds": 335
+    },
+    {
+      "title": "Black Peter",
+      "durationSeconds": 563
+    },
+    {
+      "title": "One More Saturday Night",
+      "durationSeconds": 394
+    },
+    {
+      "title": "Box of Rain",
+      "durationSeconds": 330
+    }
+  ]
+}

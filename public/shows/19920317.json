@@ -1,0 +1,80 @@
+{
+  "id": "19920317",
+  "date": "1992-03-17",
+  "venue": "Spectrum",
+  "city": "Philadelphia",
+  "state": "PA",
+  "country": "USA",
+  "tags": [
+    "Dead Drops"
+  ],
+  "svg": "/shows/19920317.svg",
+  "songCount": 16,
+  "durationSeconds": 7867,
+  "songs": [
+    {
+      "title": "Box of Rain",
+      "durationSeconds": 362
+    },
+    {
+      "title": "New Minglewood Blues",
+      "durationSeconds": 513
+    },
+    {
+      "title": "Loser",
+      "durationSeconds": 438
+    },
+    {
+      "title": "Stuck Inside Of Mobile With The Memphis Blues Again",
+      "durationSeconds": 590
+    },
+    {
+      "title": "Tennessee Jed",
+      "durationSeconds": 523
+    },
+    {
+      "title": "Cassidy",
+      "durationSeconds": 463
+    },
+    {
+      "title": "Way to Go Home",
+      "durationSeconds": 419
+    },
+    {
+      "title": "Truckin'",
+      "durationSeconds": 470
+    },
+    {
+      "title": "Spoonful",
+      "durationSeconds": 331
+    },
+    {
+      "title": "He's Gone",
+      "durationSeconds": 629
+    },
+    {
+      "title": "Drums",
+      "durationSeconds": 738
+    },
+    {
+      "title": "Space",
+      "durationSeconds": 730
+    },
+    {
+      "title": "I Need a Miracle",
+      "durationSeconds": 322
+    },
+    {
+      "title": "So Many Roads",
+      "durationSeconds": 402
+    },
+    {
+      "title": "Sugar Magnolia",
+      "durationSeconds": 606
+    },
+    {
+      "title": "The Weight",
+      "durationSeconds": 331
+    }
+  ]
+}

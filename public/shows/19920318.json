@@ -1,0 +1,88 @@
+{
+  "id": "19920318",
+  "date": "1992-03-18",
+  "venue": "Spectrum",
+  "city": "Philadelphia",
+  "state": "PA",
+  "country": "USA",
+  "tags": [
+    "Dead Drops"
+  ],
+  "svg": "/shows/19920318.svg",
+  "songCount": 18,
+  "durationSeconds": 9849,
+  "songs": [
+    {
+      "title": "Touch of Grey",
+      "durationSeconds": 403
+    },
+    {
+      "title": "Wang Dang Doodle",
+      "durationSeconds": 416
+    },
+    {
+      "title": "Jack-A-Roe",
+      "durationSeconds": 338
+    },
+    {
+      "title": "It's All Over Now",
+      "durationSeconds": 414
+    },
+    {
+      "title": "Row Jimmy",
+      "durationSeconds": 663
+    },
+    {
+      "title": "Picasso Moon",
+      "durationSeconds": 442
+    },
+    {
+      "title": "Deal",
+      "durationSeconds": 484
+    },
+    {
+      "title": "Eyes Of The World",
+      "durationSeconds": 826
+    },
+    {
+      "title": "Corrina",
+      "durationSeconds": 734
+    },
+    {
+      "title": "Playing in the Band",
+      "durationSeconds": 266
+    },
+    {
+      "title": "Uncle John's Band",
+      "durationSeconds": 740
+    },
+    {
+      "title": "Drums",
+      "durationSeconds": 576
+    },
+    {
+      "title": "Space",
+      "durationSeconds": 954
+    },
+    {
+      "title": "Wave to the Wind",
+      "durationSeconds": 511
+    },
+    {
+      "title": "Wharf Rat",
+      "durationSeconds": 563
+    },
+    {
+      "title": "Throwing Stones",
+      "durationSeconds": 558
+    },
+    {
+      "title": "Not Fade Away",
+      "durationSeconds": 589
+    },
+    {
+      "title": "Brokedown Palace",
+      "durationSeconds": 372
+    }
+  ]
+}
